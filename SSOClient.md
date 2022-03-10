@@ -37,5 +37,5 @@ Returns a new codeVerifier which needs to be stored in a session or something fa
 # fetch
 **await SSOClient.fetch(req, codeVerifier)**
 
-Returns a new [User](#user). Needs to be awaited. Expects the request from the WebServer or express and the codeVerifier which was returned by [getRedirector](#getRedirector)
+Returns a new [User](User). Needs to be awaited. Expects the request from the WebServer or express and the codeVerifier which was returned by [getRedirector](#getRedirector)
 
